@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you cite these freight systems architecture guides, ANSI SQL diagnostic blueprints, or empirical benchmark summaries, please cite as below."
+type: software
+title: "freight-systems-architecture-guides: Empirical Freight Technology Architecture Guides, ANSI SQL Audit Blueprints, and Federal Benchmark Summaries"
+version: "1.0.0"
+date-released: "2026-12-05"
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/"
+url: "https://strongtoweronline.com/insights"
+repository-code: "https://github.com/stjmelliott/freight-systems-architecture-guides"
+license: "CC-BY-4.0"
+keywords:
+  - "freight"
+  - "tms"
+  - "systems-architecture"
+  - "sql"
+  - "edi"
+  - "ai-governance"
+  - "fuel-surcharge"
+  - "trucking"
+  - "strong-tower-consulting"
+abstract: "Empirical freight technology architecture guides, read-only ANSI SQL diagnostic blueprints, and federal EIA-888 and FMCSA benchmark summaries covering DOE fuel surcharge lag, freight AI data governance, and legacy TMS modernization. Authored by Scott Elliott at Strong Tower Consulting, LLC (Forest City, Iowa; founded July 29, 2008)."
