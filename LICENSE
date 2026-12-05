@@ -1,0 +1,34 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Strong Tower Consulting, LLC (https://strongtoweronline.com/)
+
+The architectural guides, executive summaries, ANSI SQL audit blueprints, Python
+reference excerpts, and HTML documentation in this repository are licensed under
+the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by/4.0/
+
+You are free to:
+- Share: copy and redistribute the material in any medium or format
+- Adapt: remix, transform, and build upon the material for any purpose, even commercially
+
+Under the following terms:
+- Attribution: You must give appropriate credit to Scott Elliott / Strong Tower
+  Consulting, LLC (https://strongtoweronline.com/insights), provide a link to
+  the license, and indicate if changes were made.
+
+Underlying Public Domain Federal Data Notice:
+- Weekly U.S. On-Highway Diesel Fuel retail price observations are sourced from
+  the U.S. Energy Information Administration (EIA), Form EIA-888, Gasoline and
+  Diesel Fuel Update (https://www.eia.gov/petroleum/gasdiesel/index.php).
+- Aggregate U.S. motor carrier counts and safety-rating distributions are sourced
+  from the U.S. Department of Transportation / FMCSA Motor Carrier Census Open
+  Data (Dataset ID: az4n-8mr2, https://data.transportation.gov/resource/az4n-8mr2).
+Both federal datasets are works of the U.S. Federal Government in the Public
+Domain under 17 U.S.C. § 105.
+
+Trademark Notice:
+TruckMate®, McLeod®, SAP ASE / Sybase, Microsoft SQL Server, IBM Db2, ANSI X12,
+and NMFTA remain the trademarks and property of their respective owners. SQL
+examples are sanitized illustrative blueprints for engineering review.
